@@ -1,0 +1,7 @@
+{
+  "model": "your-vision-model-id",
+  "mode": "schema",
+  "key_env": "",
+  "base_url": "http://127.0.0.1:1234/v1",
+  "comfy_url": "http://127.0.0.1:8188"
+}

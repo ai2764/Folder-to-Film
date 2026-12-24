@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+*.local.json
+**/cast.json
+**/references/
+* - Film/
+*.mp4
+*.wav
+*.log
+.ruff_cache/
+.pytest_cache/
+models/
+.env.*
+*.safetensors
+*.gguf
+*.ckpt
+Keyframes/
